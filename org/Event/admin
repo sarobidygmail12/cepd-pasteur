@@ -1,0 +1,36 @@
+step 1 :
+    Create back end entity :  {
+        title : string;
+        shortDescription :string:
+        description: string;
+        Date : Date;
+        photo : link 
+    }
+
+step 2 : 
+
+     - Create controller to manage these features recive and save 
+
+step 3 : 
+
+     - Create controller to view all event 
+
+step 4 : 
+
+     - Create controller to delete 
+
+step 5 : 
+
+     - on front create store to recive data form back end : {
+        listEvent: any
+     }
+    
+    - create form to upload data : {
+        title : string;
+        shortDescription :string:
+        description: string;
+        Date : Date;
+        photo : link 
+    }
+
+    - create service to post Data

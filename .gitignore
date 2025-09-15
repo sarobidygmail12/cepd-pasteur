@@ -1,0 +1,6 @@
+/cloud/node_modules
+/cloud/File
+/view/node_modules
+/view/.next
+/view/.env
+/cloud/.env

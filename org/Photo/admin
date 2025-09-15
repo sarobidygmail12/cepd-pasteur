@@ -1,0 +1,43 @@
+step 1 :
+
+  - Create store to magae data to display le photo and album 
+    * listAlum : {
+        name:string;
+    }
+    * listpicture : { 
+              date : Date;
+              link : string;
+              album : string;
+    }
+    
+step 2 :
+
+  - create back end 
+        create entity 
+          album : {
+              name :string;
+          }
+          picture : {
+              date : Date;
+              link : string;
+              album : relation.ManyToOne
+          }
+
+  - create a route to link controller 
+  - create controller upload and save link and what album 
+
+step 3:
+
+  - Create controller to create new album 
+  - Create controller to delete album 
+  - Create service to send name new album -> when success redirect to album.
+
+step 4: 
+
+  - create controller to view all album.
+  - create controller to send result from back end and filter by dynamique album.
+
+
+step 5 :
+
+  - select many 5 album favory to display landing page.
